@@ -357,3 +357,40 @@ form input, form textarea {
   background: #fff; border: 1px solid var(--border-subtle);
   padding: 14px 20px; font-size: 13px; box-shadow: 0 8px 24px rgba(0,0,0,0.08);
   z-index: 200;} 
+@media (max-width: 768px) {
+  .about-grid,
+  .about-container,
+  .about-content,
+  #about > div {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+  }
+
+  .about-image,
+  .about-photo,
+  .photo-frame,
+  #about img {
+    width: 100% !important;
+    max-width: 340px !important;
+    height: auto !important;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin: 0 auto !important;
+  }
+
+  .about-badge,
+  .photo-caption,
+  .story-person-badge {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin-top: -1.5rem;
+    max-width: 260px;
+  }
+
+  h1, h2, .about-heading {
+    font-size: clamp(2rem, 8vw, 3rem) !important;
+    line-height: 1.15 !important;
+  }}
