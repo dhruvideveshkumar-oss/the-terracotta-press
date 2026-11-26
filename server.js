@@ -3,14 +3,14 @@ const fs = require('fs');
 const path = require('path');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const DATA_FILE = path.join(__dirname, 'inquiries.json');
 
 // Your private passcode for Owner Door (you can change this anytime)
 const OWNER_PASSCODE = 'dhruvi2026';
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, '')));
 
 function readInquiries() {
   if (!fs.existsSync(DATA_FILE)) return [];
